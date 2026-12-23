@@ -1199,14 +1199,7 @@ function RecentlyAddedSection() {
 
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const [draggingIdx, setDraggingIdx] = useState<number | null>(null);
-  const [cardWidth, setCardWidth] = useState(() => {
-    if (typeof window === "undefined") return 660;
-    return window.innerWidth >= 1024
-      ? 660
-      : window.innerWidth >= 640
-        ? 520
-        : 380;
-  });
+  const [cardWidth, setCardWidth] = useState(660);
 
   useLayoutEffect(() => {
     const update = () => {
@@ -1974,9 +1967,7 @@ export default function HeroSectionAbstract() {
   const [isPaused, setIsPaused] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [hasMounted, setHasMounted] = useState(false);
-  const [viewportWidth, setViewportWidth] = useState(() =>
-    typeof window !== "undefined" ? window.innerWidth : 1440,
-  );
+  const [viewportWidth, setViewportWidth] = useState(1440);
 
   useLayoutEffect(() => {
     const updateWidth = () => setViewportWidth(window.innerWidth);
