@@ -28,56 +28,68 @@ interface ShowcaseSlide {
 
 const ONLYUI_SLIDES: ShowcaseSlide[] = [
   {
-    id: "charts-ai-analyst",
-    title: "AI Analyst & SQL Charts",
-    src: "/showcase/charts-ai-analyst.avif",
-    alt: "AI analyst SQL and chart card component thumbnail",
+    id: "editorial-hero-typography",
+    title: "Editorial Hero & Typography",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
+    alt: "Editorial Hero & Typography showcase",
   },
   {
-    id: "charts-usage-dashboard",
-    title: "Usage & Budget Dashboard",
-    src: "/showcase/charts-usage-dashboard.avif",
-    alt: "Cloud usage and budget forecast dashboard thumbnail",
+    id: "interactive-studio-header",
+    title: "Interactive Studio Header",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad7536ac33ae426369435.png",
+    alt: "Interactive Studio Header showcase",
   },
   {
-    id: "hero-data-analyst",
-    title: "Data Analyst Hero Section",
-    src: "/showcase/hero-data-analyst.avif",
-    alt: "Data analyst marketing hero section thumbnail",
+    id: "minimalist-product-landing",
+    title: "Minimalist Product Landing",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acf4c09dbb80829083894.png",
+    alt: "Minimalist Product Landing showcase",
   },
   {
-    id: "features-dev-tool",
-    title: "Developer Tool Features",
-    src: "/showcase/features-dev-tool.avif",
-    alt: "Developer tool features section thumbnail",
+    id: "architectural-split-showcase",
+    title: "Architectural Split Showcase",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acf76be2f7f7264375739.jpg",
+    alt: "Architectural Split Showcase",
   },
   {
-    id: "settings-security",
-    title: "Account Security Settings",
-    src: "/showcase/settings-security.avif",
-    alt: "Account security settings dashboard thumbnail",
+    id: "motion-story-section",
+    title: "Motion Story Section",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
+    alt: "Motion Story Section showcase",
   },
   {
-    id: "settings-billing",
-    title: "Billing & Invoice Table",
-    src: "/showcase/settings-billing.avif",
-    alt: "Billing settings and invoice table thumbnail",
+    id: "brutalist-grid-layout",
+    title: "Brutalist Grid Layout",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad604f94b29f341656672.jpg",
+    alt: "Brutalist Grid Layout showcase",
   },
   {
-    id: "forms-onboarding",
-    title: "Multi-Step Onboarding",
-    src: "/showcase/forms-onboarding.avif",
-    alt: "Multi-step onboarding form wizard thumbnail",
+    id: "modular-feature-bento",
+    title: "Modular Feature Bento",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acfa75596d95544901222.jpg",
+    alt: "Modular Feature Bento showcase",
   },
   {
-    id: "gallery-image-sphere",
-    title: "3D Image Sphere Gallery",
-    src: "/showcase/gallery-image-sphere.avif",
-    alt: "3D spherical image gallery component thumbnail",
+    id: "interactive-index-table",
+    title: "Interactive Index Table",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6accd5a83202d399397219.jpg",
+    alt: "Interactive Index Table showcase",
+  },
+  {
+    id: "spatial-composition",
+    title: "3D Spatial Composition",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad09c2c7a290336913388.png",
+    alt: "3D Spatial Composition showcase",
+  },
+  {
+    id: "abstract-shader-artwork",
+    title: "Abstract Shader Artwork",
+    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3773cb81cf188519767.jpg",
+    alt: "Abstract Shader Artwork showcase",
   },
 ];
 
-// 8 unique slides wrap cleanly off-screen at ±4
+// Same set used across the hero ring and the showcase tabs
 const RING_SLIDES = ONLYUI_SLIDES;
 const TOTAL = RING_SLIDES.length;
 const ANGLE_STEP_DEG = 34;
@@ -492,34 +504,34 @@ const SHOWCASE_TAB_DATA: Record<
   sections: {
     label: "Sections",
     items: [
-      ONLYUI_SLIDES[2],
-      ONLYUI_SLIDES[3],
       ONLYUI_SLIDES[0],
       ONLYUI_SLIDES[1],
-      ONLYUI_SLIDES[6],
-      ONLYUI_SLIDES[7],
+      ONLYUI_SLIDES[2],
+      ONLYUI_SLIDES[3],
+      ONLYUI_SLIDES[4],
+      ONLYUI_SLIDES[5],
     ],
   },
   blocks: {
     label: "Blocks",
     items: [
-      ONLYUI_SLIDES[4],
-      ONLYUI_SLIDES[5],
-      ONLYUI_SLIDES[1],
       ONLYUI_SLIDES[6],
+      ONLYUI_SLIDES[7],
+      ONLYUI_SLIDES[8],
+      ONLYUI_SLIDES[9],
       ONLYUI_SLIDES[0],
-      ONLYUI_SLIDES[3],
+      ONLYUI_SLIDES[1],
     ],
   },
   illustrations: {
     label: "illustrations",
     items: [
-      ONLYUI_SLIDES[7],
-      ONLYUI_SLIDES[0],
       ONLYUI_SLIDES[2],
       ONLYUI_SLIDES[3],
       ONLYUI_SLIDES[4],
       ONLYUI_SLIDES[5],
+      ONLYUI_SLIDES[6],
+      ONLYUI_SLIDES[7],
     ],
   },
 };
@@ -1121,68 +1133,7 @@ function SeeForYourselfSection() {
   );
 }
 
-const RECENTLY_ADDED_ITEMS: ShowcaseSlide[] = [
-  {
-    id: "rec-1",
-    title: "Editorial Hero & Typography",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad621912bf6a571443881.jpg",
-    alt: "Editorial Hero & Typography showcase",
-  },
-  {
-    id: "rec-2",
-    title: "Interactive Studio Header",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad7536ac33ae426369435.png",
-    alt: "Interactive Studio Header showcase",
-  },
-  {
-    id: "rec-3",
-    title: "Minimalist Product Landing",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acf4c09dbb80829083894.png",
-    alt: "Minimalist Product Landing showcase",
-  },
-  {
-    id: "rec-4",
-    title: "Architectural Split Showcase",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acf76be2f7f7264375739.jpg",
-    alt: "Architectural Split Showcase",
-  },
-  {
-    id: "rec-5",
-    title: "Motion Story Section",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ae3676fd84ea033783765.jpg",
-    alt: "Motion Story Section showcase",
-  },
-  {
-    id: "rec-6",
-    title: "Brutalist Grid Layout",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad604f94b29f341656672.jpg",
-    alt: "Brutalist Grid Layout showcase",
-  },
-  {
-    id: "rec-7",
-    title: "Modular Feature Bento",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6acfa75596d95544901222.jpg",
-    alt: "Modular Feature Bento showcase",
-  },
-  {
-    id: "rec-8",
-    title: "Interactive Index Table",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6accd5a83202d399397219.jpg",
-    alt: "Interactive Index Table showcase",
-  },
-  {
-    id: "rec-9",
-    title: "3D Spatial Composition",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ad09c2c7a290336913388.png",
-    alt: "3D Spatial Composition showcase",
-  },
-  {
-    id: "rec-10",
-    title: "Abstract Shader Artwork",
-    src: "https://assets.awwwards.com/awards/media/cache/thumb_880_660/submissions/2026/10/6ac3773cb81cf188519767.jpg",
-    alt: "Abstract Shader Artwork showcase",
-  },
-];
+const RECENTLY_ADDED_ITEMS: ShowcaseSlide[] = ONLYUI_SLIDES;
 
 function RecentlyAddedSection() {
   const sectionRef = useRef<HTMLElement | null>(null);
